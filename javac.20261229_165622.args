@@ -1,0 +1,15 @@
+-proc:none
+-Xmaxerrs
+5000
+-d
+/tmp/o
+src/main/java/com/hybrids/Hybrids.java
+src/main/java/com/hybrids/Network.java
+src/main/java/com/hybrids/HybridEntity.java
+src/main/java/com/hybrids/Species.java
+src/main/java/com/hybrids/client/HybridModel.java
+src/main/java/com/hybrids/client/ClientSetup.java
+src/main/java/com/hybrids/client/HybridRenderer.java
+src/main/java/com/hybrids/client/DialogScreen.java
+src/main/java/com/hybrids/client/HybridMeshes.java
+src/main/java/com/hybrids/BreedingEvents.java
